@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"cli"},{"l":"Dominio"},{"l":"eccezioni"},{"l":"GUI"},{"l":"jbook.util"},{"l":"test"}];updateSearchResults();
